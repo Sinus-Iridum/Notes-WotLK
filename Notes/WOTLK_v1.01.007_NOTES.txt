@@ -1,0 +1,4 @@
+Notes WotLK 3.3.5a v1.01.007 - bottom left button row nudge
+
+- Moved the New / Copy / Delete button row down by 4 pixels so it better covers the original bottom-left button artwork slot.
+- No scrollbar, editor, list, Tools popup, or close-button geometry changed from v1.01.006.

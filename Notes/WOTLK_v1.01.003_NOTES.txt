@@ -1,0 +1,9 @@
+Notes WotLK 3.3.5a v1.01.003 - layout cleanup
+
+- Removed duplicate edited timestamp above the editor. The list timestamp now includes the year.
+- Moved per-note category editing into the Tools popup to free the parchment editor area.
+- Expanded the note text edit area so the yellow parchment belongs to the note body.
+- Adjusted list title/date widths to prevent overlap.
+- Shortened and repositioned scroll areas so scrollbars stop before the bottom button area.
+- Capitalized New, Copy, Delete, and default note labels.
+- Slightly adjusted bottom button placement/inset.

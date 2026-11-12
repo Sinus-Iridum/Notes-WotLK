@@ -1,0 +1,4 @@
+Notes v1.01.016
+
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.

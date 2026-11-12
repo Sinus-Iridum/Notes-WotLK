@@ -1,0 +1,9 @@
+Notes WotLK 3.3.5a v1.01.014
+
+- Metadata/versioning compatibility update only.
+- Restores the standard WoW ## Version field to the verified original addon version 4.1.
+- Adds ## X-Fork-Version: 1.01.014 for the maintained fork release number.
+- Updates ## X-NotesBuild to WotLK 3.3.5a v1.01.014.
+- Sets Sinus_Iridum as public fork author and maintainer while preserving the original author metadata.
+- Preserves Interface 30300 because that value is required by the WotLK 3.3.5a backport; original Interface 40100 remains archived in X-Original-Interface.
+- No Lua, XML, UI, saved-variable, or scrollbar behavior changes.

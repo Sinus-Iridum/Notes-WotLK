@@ -1,0 +1,9 @@
+Notes WotLK 3.3.5a v1.01.011 - list/editor fit polish
+
+- Widened the Sort button so longer labels such as Sort: Category fit better.
+- Kept the Minimap label but tightened top-row spacing.
+- Removed Manual from the visible sort cycle in the previous build; Created is the chronological/default sort.
+- Restored list timestamp readability by increasing its font slightly.
+- Let the left note list use one more row of the available pane while still avoiding the bottom buttons.
+- Increased the note editor usable height so text can use more parchment area without reaching the dark/red bottom art line.
+- Did not move the scrollbars.

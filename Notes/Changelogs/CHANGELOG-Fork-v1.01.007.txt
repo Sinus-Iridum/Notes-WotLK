@@ -1,0 +1,6 @@
+Notes v1.01.007
+
+- Moved the New / Copy / Delete button row down by 4 pixels so it better covers the
+  original bottom-left button artwork slot.
+- No scrollbar, editor, list, Tools popup, or close-button geometry changed from
+  v1.01.006.

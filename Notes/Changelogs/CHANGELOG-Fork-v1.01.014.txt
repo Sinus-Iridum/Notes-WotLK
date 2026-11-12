@@ -1,0 +1,6 @@
+Notes v1.01.014
+
+- Restores the standard WoW ## Version field to the verified original addon version
+  4.1.
+- Adds ## X-Fork-Version: 1.01.014 for the maintained fork release number.
+- Updates ## X-NotesBuild to WotLK 3.3.5a v1.01.014.

@@ -1,0 +1,6 @@
+Notes v1.01.011
+
+- Removed Manual from the visible sort cycle in the previous build; Created is the
+  chronological/default sort.
+- Restored list timestamp readability by increasing its font slightly.
+- Widened the Sort button so longer labels such as Sort: Category fit better.

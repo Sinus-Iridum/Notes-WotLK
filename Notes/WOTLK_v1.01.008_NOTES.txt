@@ -1,0 +1,6 @@
+Notes WotLK 3.3.5a v1.01.008 - final tiny alignment polish
+
+- Nudged New / Copy / Delete slightly upward after the v1.01.007 button-row nudge went a little too low.
+- Nudged the bottom Close button slightly upward to hide the black edge while staying in its art slot.
+- Reduced the editable note body height slightly so the final visible text line no longer sits on the darker bottom parchment artwork.
+- Left the working scrollbars and Tools popup behavior untouched.

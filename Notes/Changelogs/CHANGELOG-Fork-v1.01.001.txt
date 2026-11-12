@@ -1,0 +1,7 @@
+Notes v1.01.001
+
+- Moved Font/Clear/Restore/Templates/Import/Export/Backup into one clean tools row
+  above the bottom buttons.
+- Enlarged the Notes frame to fit the all-in-one QoL controls.
+- Repositioned the top Search/Category/Scope/Sort/Pin/Minimap controls so they do not
+  overlap the frame icon or each other.

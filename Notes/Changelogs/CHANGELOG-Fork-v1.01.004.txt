@@ -1,0 +1,5 @@
+Notes v1.01.004
+
+- Restored New/Copy/Delete to the original bottom art slot vertical placement.
+- Reduced timestamp font size while keeping DD/MM/YYYY HH:MM.
+- Moved the Category filter out of the main top row and into Tools.

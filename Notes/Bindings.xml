@@ -1,0 +1,7 @@
+<Bindings>
+	<Binding name="NOTESTOGGLE" description="Notes starten" header="NOTESHEADER" runOnUp="true">
+		if (keystate ~= "down") then
+		    NotesFrame_Toggle();
+		end
+	</Binding>
+</Bindings>

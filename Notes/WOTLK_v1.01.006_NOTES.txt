@@ -1,0 +1,8 @@
+Notes WotLK 3.3.5a v1.01.006 - final alignment and ESC cleanup
+
+- Nudged the top-right X close button back toward the original artwork slot.
+- Lowered and widened the bottom Close button to better cover its bottom art slot.
+- Repositioned the Saved/Unsaved status and character counter, and bracketed the status text as [Saved] / [Unsaved].
+- Kept the duplicate edited timestamp removed; list timestamps remain DD/MM/YYYY HH:MM.
+- Tools popup is now parented to the Notes window, hides with the main window, and is registered for ESC closing.
+- Gave the parchment editor a little more usable horizontal space without touching the scrollbars.

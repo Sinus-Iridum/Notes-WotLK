@@ -1,0 +1,8 @@
+Notes v1.01.008
+
+- Reduced the editable note body height slightly so the final visible text line no
+  longer sits on the darker bottom parchment artwork.
+- Nudged New / Copy / Delete slightly upward after the v1.01.007 button-row nudge went
+  a little too low.
+- Nudged the bottom Close button slightly upward to hide the black edge while staying
+  in its art slot.

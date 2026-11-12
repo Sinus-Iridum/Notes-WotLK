@@ -1,0 +1,11 @@
+v1.01.004 - precision layout correction
+
+- Restored New/Copy/Delete to the original bottom art slot vertical placement.
+- Widened and repositioned Close to better fill its original art slot.
+- Narrowed the note-list rows and timestamp field so dates stop before the list scrollbar.
+- Reduced timestamp font size while keeping DD/MM/YYYY HH:MM.
+- Moved the Category filter out of the main top row and into Tools.
+- Kept per-note Category editing inside Tools.
+- Removed duplicate edited timestamp from the note body area.
+- Repositioned the note body edit frame to sit inside the parchment area.
+- Shortened/repositioned scrollbars so they do not run into the bottom buttons.

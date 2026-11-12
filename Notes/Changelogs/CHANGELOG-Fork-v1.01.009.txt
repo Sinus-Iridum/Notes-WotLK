@@ -1,0 +1,6 @@
+Notes v1.01.009
+
+- Added an editor safe zone so the final usable line stays above the darker bottom
+  parchment art.
+- Moved the [Saved]/[Unsaved] status and character counter down by 1px.
+- Reverted the bottom Close button vertical position from v1.01.008.

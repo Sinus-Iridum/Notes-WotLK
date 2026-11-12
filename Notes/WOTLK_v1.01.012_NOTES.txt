@@ -1,0 +1,6 @@
+Notes WotLK 3.3.5a v1.01.012 - editor green-zone polish
+
+- Reduced the note body usable text height moderately: it should still use the lower safe parchment area, but stop before the darker/red bottom strip.
+- Increased the editbox bottom text inset slightly.
+- Did not move, resize, or otherwise touch either scrollbar.
+- Did not change buttons, top row, note list, Tools popup, status, or counter layout.

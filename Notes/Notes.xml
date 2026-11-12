@@ -1,0 +1,426 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\FrameXML\UI.xsd">
+	<Script file="localization.lua"/>
+	<Script file="Notes.lua"/>
+	
+	<Button name="NotesFrameTitleButtonTemplate" virtual="true">
+		<Size>
+			<AbsDimension x="286" y="18"/>
+		</Size>
+		<Layers>
+			<Layer level="BACKGROUND">
+				<FontString name="$parentTag" inherits="GameFontDisableSmall" justifyH="RIGHT" parentKey="tag">
+					<Size>
+						<AbsDimension x="106" y="16"/>
+					</Size>
+					<Anchors>
+						<Anchor point="RIGHT">
+							<Offset>
+								<AbsDimension x="-4" y="0"/>
+							</Offset>
+						</Anchor>
+					</Anchors>
+				</FontString>
+				<FontString name="$parentGroupMates" inherits="GameFontNormalSmall" justifyH="LEFT" hidden="true" parentKey="groupMates">
+					<Size>
+						<AbsDimension x="1" y="1"/>
+					</Size>
+					<Anchors>
+						<Anchor point="LEFT">
+							<Offset>
+								<AbsDimension x="0" y="0"/>
+							</Offset>
+						</Anchor>
+					</Anchors>
+				</FontString>
+				<Texture name="$parentCheck" urgency="5" file="Interface\Buttons\UI-CheckBox-Check" hidden="true" parentKey="check">
+					<Size>
+						<AbsDimension x="16" y="16"/>
+					</Size>
+					<Anchors>
+						<Anchor point="LEFT"/>
+					</Anchors> 
+				</Texture>
+			</Layer>
+		</Layers>
+		<Scripts>
+			<OnLoad>
+				NotesFrameTitleButton_OnLoad(self);
+			</OnLoad>
+			<OnEvent>
+				NotesFrameTitleButton_OnEvent(self, event, ...);
+			</OnEvent>
+			<OnClick>
+				NotesFrameTitleButton_OnClick(self, button, down);
+			</OnClick>
+			<OnEnter>
+				NotesFrameTitleButton_OnEnter(self);
+			</OnEnter>
+			<OnLeave>
+				NotesFrameTitleButton_OnLeave(self);
+			</OnLeave>
+		</Scripts>
+		<NormalTexture urgency="5" file="Interface\Buttons\UI-MinusButton-UP">
+			<Size>
+				<AbsDimension x="16" y="16"/>
+			</Size>
+			<Anchors>
+				<Anchor point="LEFT">
+					<Offset>
+						<AbsDimension x="3" y="0"/>
+					</Offset>
+				</Anchor>
+			</Anchors>
+		</NormalTexture>
+		<HighlightTexture name="$parentHighlight" file="Interface\Buttons\UI-PlusButton-Hilight" alphaMode="ADD">
+			<Size>
+				<AbsDimension x="16" y="16"/>
+			</Size>
+			<Anchors>
+				<Anchor point="LEFT">
+					<Offset>
+						<AbsDimension x="3" y="0"/>
+					</Offset>
+				</Anchor>
+			</Anchors>
+		</HighlightTexture>
+		<ButtonText name="$parentNormalText" nonspacewrap="true" parentKey="normalText">
+			<Size>
+				<AbsDimension x="150" y="12"/>
+			</Size>
+			<Anchors>
+				<Anchor point="LEFT">
+					<Offset>
+						<AbsDimension x="20" y="0"/>
+					</Offset>
+				</Anchor>
+			</Anchors> 
+		</ButtonText>
+		<NormalFont style="GameFontNormalLeft"/>
+		<HighlightFont style="GameFontHighlightLeft"/>
+		<DisabledFont style="GameFontHighlightLeft"/>
+	</Button>
+	
+	<Frame name="NotesFrame" toplevel="true" enableMouse="true" parent="UIParent" hidden="true" movable="true">
+		<Size>
+			<AbsDimension x="682" y="447"/>
+		</Size>
+		<Anchors>
+			<Anchor point="TOPLEFT"/>
+		</Anchors>
+		<Layers>
+			<Layer level="BACKGROUND">
+				<Texture urgency="5" file="Interface\Addons\Notes\images\frame-icon">
+					<Size>
+						<AbsDimension x="64" y="64"/>
+					</Size>
+					<Anchors>
+						<Anchor point="TOPLEFT">
+							<Offset>
+								<AbsDimension x="3" y="-4"/>
+							</Offset>
+						</Anchor>
+					</Anchors>
+				</Texture>
+			</Layer>
+			<Layer level="BORDER">
+				<Texture urgency="5" file="Interface\QuestFrame\UI-QuestLogDualPane-Left">
+					<Size>
+						<AbsDimension x="512" y="445"/>
+					</Size>
+					<Anchors>
+						<Anchor point="TOPLEFT"/>
+					</Anchors>
+					<TexCoords left="0.0" right="1.0" top="0.0" bottom="0.86914"/>
+				</Texture>		
+				<Texture urgency="5" file="Interface\QuestFrame\UI-QuestLogDualPane-RIGHT">
+					<Size>
+						<AbsDimension x="170" y="445"/>
+					</Size>
+					<Anchors>
+						<Anchor point="TOPRIGHT"/>
+					</Anchors>
+					<TexCoords left="0.0" right="0.6640625" top="0.0" bottom="0.86914"/>
+				</Texture>
+			</Layer>
+			<Layer level="ARTWORK">
+				<FontString name="NotesFrameTitleText" inherits="GameFontNormal" text="NOTES_TITLE">
+					<Size>
+						<AbsDimension x="300" y="14"/>
+					</Size>
+					<Anchors>
+						<Anchor point="TOP">
+							<Offset>
+								<AbsDimension x="0" y="-15"/>
+							</Offset>
+						</Anchor>
+					</Anchors>
+				</FontString>
+			</Layer>
+		</Layers>
+		<Frames>
+			<Button name="NotesFrameCloseButton" inherits="UIPanelCloseButton">
+				<Anchors>
+					<Anchor point="TOPRIGHT">
+						<Offset>
+							<AbsDimension x="0" y="-8"/>
+						</Offset>
+					</Anchor>
+				</Anchors>
+			</Button>
+			<Button name="NotesFrameCancelButton" inherits="UIPanelButtonTemplate" text="CLOSE">
+				<Size>
+					<AbsDimension x="112" y="22"/>
+				</Size>
+				<Anchors>
+					<Anchor point="BOTTOMRIGHT">
+						<Offset>
+							<AbsDimension x="-8" y="13"/>
+						</Offset>
+					</Anchor>
+				</Anchors>
+				<Scripts>
+					<OnClick>
+						HideUIPanel(NotesFrame);
+					</OnClick>
+				</Scripts>
+			</Button>
+
+			<Button name="NotesFrameCreateNoteButton" inherits="UIPanelButtonTemplate" text="NOTES_NEW">
+				<Size>
+					<AbsDimension x="110" y="21"/>
+				</Size>
+				<Anchors>
+					<Anchor point="BOTTOMLEFT">
+						<Offset>
+							<AbsDimension x="18" y="15"/>
+						</Offset>
+					</Anchor>
+				</Anchors>
+				<Scripts>
+					<OnClick>
+						NotesFrame_CreateNote();
+					</OnClick>
+				</Scripts>
+			</Button>
+			<Button name="NotesFrameCopyNoteButton" inherits="UIPanelButtonTemplate" text="NOTES_COPY">
+				<Size>
+					<AbsDimension x="95" y="21"/>
+				</Size>
+				<Anchors>
+					<Anchor point="LEFT" relativeTo="NotesFrameCreateNoteButton" relativePoint="RIGHT"/>
+				</Anchors>
+				<Scripts>
+					<OnClick>
+						NotesFrame_CopyNote();
+					</OnClick>
+				</Scripts>
+			</Button>
+			<Button name="NotesFrameDeleteNoteButton" inherits="UIPanelButtonTemplate" text="NOTES_DELETE">
+				<Size>
+					<AbsDimension x="100" y="21"/>
+				</Size>
+				<Anchors>
+					<Anchor point="LEFT" relativeTo="NotesFrameCopyNoteButton" relativePoint="RIGHT"/>
+				</Anchors>
+				<Scripts>
+					<OnClick>
+						NotesFrame_DeleteNote();
+					</OnClick>
+				</Scripts>
+			</Button>
+			
+			<Frame name="EmptyNotesFrame" hidden="true">
+				<Size>
+					<AbsDimension x="302" y="356"/>
+				</Size>
+				<Anchors>
+					<Anchor point="TOPLEFT">
+						<Offset>
+							<AbsDimension x="19" y="-73"/>
+						</Offset>
+					</Anchor>
+				</Anchors>
+				<Layers>
+					<Layer level="BACKGROUND">
+						<Texture name="$parentBackgroundTopLeft" urgency="5" file="Interface\QuestFrame\UI-QuestLog-Empty-TopLeft">
+							<Size x="256" y="256"/>
+							<Anchors>
+								<Anchor point="TOPLEFT"/>
+							</Anchors>
+							<TexCoords left="0.0" right="1.0" top="0.0" bottom="1.0"/>
+						</Texture>
+						<Texture name="$parentBackgroundBottomLeft" urgency="5" file="Interface\QuestFrame\UI-QuestLog-Empty-BotLeft">
+							<Size x="256" y="106"/>
+							<Anchors>
+								<Anchor point="BOTTOMLEFT"/>
+								<Anchor point="TOPRIGHT" relativeTo="$parentBackgroundTopLeft" relativePoint="BOTTOMRIGHT"/>
+							</Anchors>
+							<TexCoords left="0.0" right="1.0" top="0.0" bottom="0.828125"/>
+						</Texture>
+						<Texture name="$parentBackgroundTopRight" urgency="5" file="Interface\QuestFrame\UI-QuestLog-Empty-TopRight">
+							<Size x="46" y="256"/>
+							<Anchors>
+								<Anchor point="TOPRIGHT"/>
+								<Anchor point="BOTTOMLEFT" relativeTo="$parentBackgroundTopLeft" relativePoint="BOTTOMRIGHT"/>
+							</Anchors>
+							<TexCoords left="0.0" right="0.71875" top="0.0" bottom="1.0"/>
+						</Texture>
+						<Texture name="$parentBackgroundBottomRight" urgency="5" file="Interface\QuestFrame\UI-QuestLog-Empty-BotRight">
+							<Size x="46" y="106"/>
+							<Anchors>
+								<Anchor point="BOTTOMRIGHT"/>
+								<Anchor point="TOPLEFT" relativeTo="$parentBackgroundTopLeft" relativePoint="BOTTOMRIGHT"/>
+							</Anchors>
+							<TexCoords left="0.0" right="0.71875" top="0.0" bottom="0.828125"/>
+						</Texture>
+					</Layer>
+					<Layer level="ARTWORK">
+						<FontString name="NotesFrameNoQuestsText" inherits="GameFontHighlight" text="NOTES_NO_NOTES_TEXT">
+							<Size>
+								<AbsDimension x="200" y="0"/>
+							</Size>
+							<Anchors>
+								<Anchor point="CENTER">
+									<Offset>
+										<AbsDimension x="-6" y="16"/>
+									</Offset>
+								</Anchor>
+							</Anchors>
+						</FontString>
+					</Layer>
+				</Layers>
+			</Frame>
+			
+			<Frame name="EditNotesFrame" hidden="true">
+		        <Size x="295" y="336"/>
+				<Anchors>
+                    <Anchor point="TOPRIGHT">
+                        <Offset>
+                            <AbsDimension x="-32" y="-74"/>
+                        </Offset>
+                    </Anchor>
+				</Anchors>
+				<Frames>
+			
+                    <ScrollFrame name="TextScrollFrame" inherits="UIPanelScrollFrameTemplate">
+                        <Anchors>
+                            <Anchor point="TOPLEFT"/>
+                            <Anchor point="BOTTOMRIGHT"/>
+                        </Anchors>
+                        <ScrollChild>
+							<Frame name="TextScrollChildFrame" enableMouse="true">
+								<Size>
+									<AbsDimension x="290" y="306"/>
+								</Size>
+								<Anchors>
+									<Anchor point="TOPLEFT">
+										<Offset>
+											<AbsDimension x="0" y="0"/>
+										</Offset>
+									</Anchor>
+								</Anchors>
+								<Frames>
+									<EditBox name="TextBodyEditBox" letters="20000" multiLine="true" enableMouse="true" autoFocus="false">
+										<Size>
+											<AbsDimension x="276" y="262"/>
+										</Size>
+										<Anchors>
+											<Anchor point="TOPLEFT">
+												<Offset>
+													<AbsDimension x="2" y="-8"/>
+												</Offset>
+											</Anchor>
+										</Anchors>
+										<Scripts>
+											<OnTextChanged>
+												ScrollingEdit_OnTextChanged(self, self:GetParent():GetParent());
+												Notes_OnTextChanged();
+											</OnTextChanged>
+											<OnCursorChanged>
+												ScrollingEdit_OnCursorChanged(self, x, y-10, w, h);
+											</OnCursorChanged>
+											<OnUpdate>
+												ScrollingEdit_OnUpdate(self, elapsed, self:GetParent():GetParent());
+											</OnUpdate>
+											<OnEscapePressed function="EditBox_ClearFocus"/>
+										</Scripts>
+										<FontString inherits="GameFontBlack"/>
+									</EditBox>
+								</Frames>
+								<Scripts>
+									<OnMouseUp>
+										TextBodyEditBox:SetFocus();
+									</OnMouseUp> 
+								</Scripts>
+							</Frame>
+                        </ScrollChild>
+                        <Scripts>
+                        </Scripts>
+                    </ScrollFrame>
+                    
+				</Frames>
+			</Frame>
+			
+			<ScrollFrame name="NotesFrameScrollFrame" inherits="HybridScrollFrameTemplate">
+				<Size>
+					<AbsDimension x="305" y="335"/>
+				</Size>
+				<Anchors>
+					<Anchor point="TOPLEFT">
+						<Offset>
+							<AbsDimension x="19" y="-75"/>
+						</Offset>
+					</Anchor>
+				</Anchors>
+				<Frames>
+					<Slider name="$parentScrollBar" inherits="HybridScrollBarTemplate" parentKey="scrollBar">
+						<Anchors>
+							<Anchor point="TOPLEFT" relativePoint="TOPRIGHT">
+								<Offset x="0" y="-13"/>
+							</Anchor>
+							<Anchor point="BOTTOMLEFT" relativePoint="BOTTOMRIGHT">
+								<Offset x="0" y="14"/>
+							</Anchor>
+						</Anchors>
+						<Scripts>
+							<OnLoad>
+								local name = self:GetName();
+								_G[name.."BG"]:Hide();
+								_G[name.."Top"]:Hide();
+								_G[name.."Bottom"]:Hide();
+								_G[name.."Middle"]:Hide();
+								self.doNotHide = true;
+							</OnLoad>
+						</Scripts>
+					</Slider>
+					<Frame name="NotesFrameHighlightFrame" hidden="true">
+						<Anchors>
+							<Anchor point="TOPLEFT"/>
+							<Anchor point="BOTTOMRIGHT"/>
+						</Anchors>
+						<Layers>
+							<Layer level="ARTWORK">
+								<Texture name="NotesFrameSkillHighlight" file="Interface\QuestFrame\UI-QuestLogTitleHighlight" alphaMode="ADD"/>
+							</Layer>
+						</Layers>
+						<Scripts>
+							<OnLoad>
+								self:SetParent(nil);
+							</OnLoad>
+						</Scripts>
+					</Frame>
+				</Frames>
+				<Scripts>
+					<OnLoad function="NotesFrameScrollFrame_OnLoad"/>
+				</Scripts>
+			</ScrollFrame>
+		</Frames>
+		<Scripts>
+			<OnEvent function="Notes_OnEvent"/>
+			<OnLoad function="Notes_OnLoad"/>
+			<OnMouseDown function="Notes_OnMouseDown"/>
+			<OnMouseUp function="Notes_OnMouseUp"/>
+		</Scripts>
+	</Frame>
+</Ui>

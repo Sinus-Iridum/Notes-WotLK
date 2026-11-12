@@ -1,0 +1,15 @@
+Notes WotLK 3.3.5a v1.00.000 - backport foundation fix
+
+- Backported TOC interface from 40100 to 30300.
+- Preserves NotesData instead of overwriting saved notes on load.
+- Fixed note list scrolling/indexing bugs.
+- Fixed missing NotesFrame_Update callback.
+- Fixed wrong QuestLogScrollFrame update target.
+- Removed debug chat spam from create/copy/delete.
+- Removed frame-wide OnUpdate refresh spam; updates are now event/action driven.
+- Fixed right-click rename, title refresh, note selection, and delete/copy behavior.
+- Fixed note body edits writing with no selected note.
+- Increased note body letter cap from 500 to 20000.
+- Removed stray XML text near TextBodyEditBox.
+- Saves/restores the Notes window position.
+- Added fork/original metadata in Notes.toc.

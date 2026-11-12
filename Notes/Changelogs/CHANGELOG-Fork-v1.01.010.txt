@@ -1,0 +1,6 @@
+Notes v1.01.010
+
+- Removed the unused Manual sort mode from the visible sort cycle; Created now covers
+  chronological/insertion-style ordering.
+- Shifted the Search label/editbox slightly right.
+- Widened the Sort button so labels like Sort: Category fit inside the red button art.

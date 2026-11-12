@@ -1,0 +1,6 @@
+Notes WotLK 3.3.5a v1.01.009 - final line and bottom alignment polish
+
+- Reverted the bottom Close button vertical position from v1.01.008.
+- Added an editor safe zone so the final usable line stays above the darker bottom parchment art.
+- Moved the [Saved]/[Unsaved] status and character counter down by 1px.
+- Left both scrollbars untouched.

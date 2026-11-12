@@ -1,0 +1,6 @@
+Notes v1.01.013
+
+- Adjusts only the editor bottom safe zone.
+- Uses scroll-child/editor bottom padding so note text can use the lower parchment
+  area but stops before the darker bottom art strip.
+- Does not move or resize the list scrollbar or note-body scrollbar.

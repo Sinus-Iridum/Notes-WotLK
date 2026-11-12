@@ -1,0 +1,5 @@
+Notes v1.01.000
+
+- Adds live search across note titles, categories, and body text.
+- Adds category filter and per-note category editing.
+- Adds sortable note list: manual, title, category, last edited, created.

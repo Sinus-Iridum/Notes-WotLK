@@ -1,0 +1,34 @@
+Notes WotLK 3.3.5a v1.01.015 - hardening bugfix pass
+
+Data safety
+- Flushes pending note text before /notes reload and on PLAYER_LOGOUT.
+- Clear Text now requires confirmation and creates a pre-clear backup.
+- Restore now creates a pre-restore backup before replacing the current scope.
+- Backup history remains capped at 10 snapshots and now also prunes oldest snapshots when estimated note content exceeds 8 MiB, while always retaining the newest snapshot.
+
+Import / export
+- Import now requires the NOTES_EXPORT_V1 header.
+- Merge and Replace reject empty/invalid imports instead of silently changing data.
+- Malformed rows are skipped and reported when valid rows are present.
+- Imported note bodies are capped at 20,000 bytes without splitting UTF-8 sequences.
+- Imported titles/categories are capped to safe lengths.
+- Transfer text larger than the existing 500,000-character edit-box limit is rejected instead of being silently truncated.
+
+Filtering / sorting / performance
+- If the selected note becomes hidden by Search or Category Filter, the editor now deselects it instead of continuing to edit an invisible row.
+- Search/category filter changes flush pending body edits first.
+- Sort ties now have deterministic index tie-breakers.
+- Hybrid-scroll callbacks now redraw visible rows only instead of rebuilding filtering/sorting on every scroll update.
+
+Other hardening
+- Programmatic/template/copy body text is capped to the 20,000 limit.
+- Copy/rename titles are capped to the title limit.
+- Main, transfer, and templates frames are clamped to the screen.
+- Import/Export closes with the main Notes window and is registered for Escape closing.
+- Removed invalid high-byte localization comments and stale/dead helper code.
+- Release-note TXT files remain in the archive but are no longer listed as executable .toc load entries.
+
+UI geometry safety
+- Notes.xml was not changed.
+- TextScrollFrame/editor safe-zone geometry was not changed.
+- Neither scrollbar was moved, resized, re-anchored, or visually modified.

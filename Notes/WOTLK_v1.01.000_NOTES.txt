@@ -1,0 +1,17 @@
+Notes WotLK 3.3.5a v1.01.000 - all-in-one quality of life update
+
+- Adds live search across note titles, categories, and body text.
+- Adds category filter and per-note category editing.
+- Adds sortable note list: manual, title, category, last edited, created.
+- Adds pin/favorite support; pinned notes stay at the top.
+- Adds created/last edited timestamps to notes.
+- Adds delayed text saving with Saved/Unsaved status indicator.
+- Adds character-specific notes vs global notes toggle.
+- Adds import/export window for selected note or all notes.
+- Adds backup and restore for the current scope, keeping the last 10 backups.
+- Adds editor tools: clear note, font size cycle, and templates.
+- Adds templates for To-do, Raid, PvP, Profession, Macro, and Character planning notes.
+- Adds optional movable minimap button.
+- Keeps original Notes 4.1 author/version/interface metadata in the TOC.
+
+The editor character limit remains 20000 characters per note for WotLK UI stability.

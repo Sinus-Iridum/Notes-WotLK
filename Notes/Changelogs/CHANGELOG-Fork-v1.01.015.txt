@@ -1,0 +1,3 @@
+Notes v1.01.015
+
+- Added a backup before clearing or restoring notes and tightened import validation.

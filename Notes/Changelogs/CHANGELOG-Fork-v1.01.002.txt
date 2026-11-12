@@ -1,0 +1,7 @@
+Notes v1.01.002
+
+- Restored the original bottom button row spacing and raised it away from the black
+  artwork seam.
+- Moved the editor text area lower so the category/edit metadata row no longer enters
+  the note body.
+- Reduced list/editor scrollbar heights so they stop above the bottom button row.

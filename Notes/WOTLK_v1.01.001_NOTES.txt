@@ -1,0 +1,7 @@
+Notes WotLK 3.3.5a v1.01.001 - layout overlap hotfix
+
+- Enlarged the Notes frame to fit the all-in-one QoL controls.
+- Repositioned the top Search/Category/Scope/Sort/Pin/Minimap controls so they do not overlap the frame icon or each other.
+- Enlarged the note list and editor areas for the larger frame.
+- Moved Font/Clear/Restore/Templates/Import/Export/Backup into one clean tools row above the bottom buttons.
+- Kept all v1.01.000 features and saved-variable compatibility.

@@ -1,0 +1,111 @@
+Notes for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/Notes-WotLK
+
+v1.01.016
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.01.015
+- Added a backup before clearing or restoring notes and tightened import validation.
+
+v1.01.014
+- Restores the standard WoW ## Version field to the verified original addon version
+  4.1.
+- Adds ## X-Fork-Version: 1.01.014 for the maintained fork release number.
+- Updates ## X-NotesBuild to WotLK 3.3.5a v1.01.014.
+
+v1.01.013
+- Adjusts only the editor bottom safe zone.
+- Uses scroll-child/editor bottom padding so note text can use the lower parchment
+  area but stops before the darker bottom art strip.
+- Does not move or resize the list scrollbar or note-body scrollbar.
+
+v1.01.012
+- Reduced the note body usable text height moderately: it should still use the lower
+  safe parchment area, but stop before the darker/red bottom strip.
+- Increased the editbox bottom text inset slightly.
+- Did not move, resize, or otherwise touch either scrollbar.
+
+v1.01.011
+- Removed Manual from the visible sort cycle in the previous build; Created is the
+  chronological/default sort.
+- Restored list timestamp readability by increasing its font slightly.
+- Widened the Sort button so longer labels such as Sort: Category fit better.
+
+v1.01.010
+- Removed the unused Manual sort mode from the visible sort cycle; Created now covers
+  chronological/insertion-style ordering.
+- Shifted the Search label/editbox slightly right.
+- Widened the Sort button so labels like Sort: Category fit inside the red button art.
+
+v1.01.009
+- Added an editor safe zone so the final usable line stays above the darker bottom
+  parchment art.
+- Moved the [Saved]/[Unsaved] status and character counter down by 1px.
+- Reverted the bottom Close button vertical position from v1.01.008.
+
+v1.01.008
+- Reduced the editable note body height slightly so the final visible text line no
+  longer sits on the darker bottom parchment artwork.
+- Nudged New / Copy / Delete slightly upward after the v1.01.007 button-row nudge went
+  a little too low.
+- Nudged the bottom Close button slightly upward to hide the black edge while staying
+  in its art slot.
+
+v1.01.007
+- Moved the New / Copy / Delete button row down by 4 pixels so it better covers the
+  original bottom-left button artwork slot.
+- No scrollbar, editor, list, Tools popup, or close-button geometry changed from
+  v1.01.006.
+
+v1.01.006
+- Nudged the top-right X close button back toward the original artwork slot.
+- Lowered and widened the bottom Close button to better cover its bottom art slot.
+- Repositioned the Saved/Unsaved status and character counter, and bracketed the
+  status text as [Saved] / [Unsaved].
+
+v1.01.005
+- Restored the main Notes frame to the original 682x447 QuestLog dual-pane geometry.
+- Restored New / Copy / Delete to their original bottom art slots, raised slightly.
+- Rebuilt the left list width so timestamps end before the list scrollbar.
+
+v1.01.004
+- Restored New/Copy/Delete to the original bottom art slot vertical placement.
+- Reduced timestamp font size while keeping DD/MM/YYYY HH:MM.
+- Moved the Category filter out of the main top row and into Tools.
+
+v1.01.003
+- Removed duplicate edited timestamp above the editor.
+- Moved per-note category editing into the Tools popup to free the parchment editor
+  area.
+- Expanded the note text edit area so the yellow parchment belongs to the note body.
+
+v1.01.002
+- Restored the original bottom button row spacing and raised it away from the black
+  artwork seam.
+- Moved the editor text area lower so the category/edit metadata row no longer enters
+  the note body.
+- Reduced list/editor scrollbar heights so they stop above the bottom button row.
+
+v1.01.001
+- Moved Font/Clear/Restore/Templates/Import/Export/Backup into one clean tools row
+  above the bottom buttons.
+- Enlarged the Notes frame to fit the all-in-one QoL controls.
+- Repositioned the top Search/Category/Scope/Sort/Pin/Minimap controls so they do not
+  overlap the frame icon or each other.
+
+v1.01.000
+- Adds live search across note titles, categories, and body text.
+- Adds category filter and per-note category editing.
+- Adds sortable note list: manual, title, category, last edited, created.
+
+v1.00.000
+- Fixed note list scrolling/indexing bugs.
+- Fixed missing NotesFrame_Update callback.
+- Fixed wrong QuestLogScrollFrame update target.
+
+v4.1
+- Release details unavailable.
+

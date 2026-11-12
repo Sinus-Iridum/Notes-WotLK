@@ -1,0 +1,10 @@
+v1.01.005: precision layout restore
+
+- Restored the main Notes frame to the original 682x447 QuestLog dual-pane geometry.
+- Restored New / Copy / Delete to their original bottom art slots, raised slightly.
+- Rebuilt the left list width so timestamps end before the list scrollbar.
+- Restored the list scrollbar to the divider between list and parchment.
+- Restored the note editor to the original right parchment anchor so the text starts at the proper left edge.
+- Pulled the top-right X close button inside the frame art.
+- Widened and raised the bottom Close button to better fit its slot.
+- Re-fit the top QoL controls to the original frame width.

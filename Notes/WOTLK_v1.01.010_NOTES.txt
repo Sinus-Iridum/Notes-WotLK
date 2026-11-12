@@ -1,0 +1,9 @@
+v1.01.010: top-row fit and list bottom polish
+
+- Shifted the Search label/editbox slightly right.
+- Widened the Sort button so labels like Sort: Category fit inside the red button art.
+- Renamed the top Mini button to Minimap and widened it.
+- Removed the unused Manual sort mode from the visible sort cycle; Created now covers chronological/insertion-style ordering.
+- Kept the list scrollbar geometry untouched, but clipped the final list rows above the New/Copy/Delete button row so note rows do not slide behind the bottom buttons.
+- Made list timestamps slightly smaller and tightened their reserved width.
+- Slightly realigned [Saved] and the character counter without moving scrollbars.

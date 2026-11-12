@@ -1,0 +1,5 @@
+Notes v1.01.005
+
+- Restored the main Notes frame to the original 682x447 QuestLog dual-pane geometry.
+- Restored New / Copy / Delete to their original bottom art slots, raised slightly.
+- Rebuilt the left list width so timestamps end before the list scrollbar.

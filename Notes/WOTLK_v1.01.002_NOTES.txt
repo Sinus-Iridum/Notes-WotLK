@@ -1,0 +1,8 @@
+Notes WotLK 3.3.5a v1.01.002 - clean layout hotfix
+
+- Restored the original bottom button row spacing and raised it away from the black artwork seam.
+- Shortened the note-list row layout: title on the left, compact edited date on the right, category removed from the row to prevent overlap.
+- Moved the editor text area lower so the category/edit metadata row no longer enters the note body.
+- Shortened timestamp display and moved it outside the text box area.
+- Reduced list/editor scrollbar heights so they stop above the bottom button row.
+- Consolidated extra QoL buttons into a Tools popup instead of crowding the main frame.

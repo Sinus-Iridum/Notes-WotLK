@@ -1,0 +1,6 @@
+Notes v1.01.006
+
+- Nudged the top-right X close button back toward the original artwork slot.
+- Lowered and widened the bottom Close button to better cover its bottom art slot.
+- Repositioned the Saved/Unsaved status and character counter, and bracketed the
+  status text as [Saved] / [Unsaved].

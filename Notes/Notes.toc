@@ -1,0 +1,19 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/Notes-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: |c333399ffNirriti's |rNotes
+## Author: Nirriti@Kath'goroth
+## Version: 4.1
+## X-Fork-Version: 1.01.016
+## X-NotesBuild: WotLK 3.3.5a v1.01.016
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## X-Original-Title: Nirriti's Notes
+## X-Original-Author: Nirriti@Kath'goroth
+## X-Original-Version: 4.1
+## X-Original-Interface: 40100
+## Notes: Enhanced note pad backported and stabilized for WotLK 3.3.5a.
+## DefaultState: Enabled
+## LoadOnDemand: 0
+## SavedVariables: NotesData
+Notes.xml

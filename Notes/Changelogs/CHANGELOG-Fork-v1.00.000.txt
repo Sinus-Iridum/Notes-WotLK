@@ -1,0 +1,5 @@
+Notes v1.00.000
+
+- Fixed note list scrolling/indexing bugs.
+- Fixed missing NotesFrame_Update callback.
+- Fixed wrong QuestLogScrollFrame update target.

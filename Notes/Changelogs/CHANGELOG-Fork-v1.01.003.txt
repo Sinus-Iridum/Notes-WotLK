@@ -1,0 +1,6 @@
+Notes v1.01.003
+
+- Removed duplicate edited timestamp above the editor.
+- Moved per-note category editing into the Tools popup to free the parchment editor
+  area.
+- Expanded the note text edit area so the yellow parchment belongs to the note body.
